@@ -1,0 +1,19 @@
+name: Bug Report
+description: Report a bug or glitch in any game on games.webctrl.space
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: game_name
+    attributes:
+      label: Which game has the bug?
+      placeholder: e.g., Chess / Landing Page
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: 1. Open the game\n2. Click on...\n3. Error happens
+    validations:
+      required: true
