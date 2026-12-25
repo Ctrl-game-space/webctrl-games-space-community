@@ -1,0 +1,31 @@
+name: Submit a New Game Idea
+description: Propose a new browser-based game to add to games.webctrl.space
+title: "[Game]: "
+labels: ["enhancement", "new-game"]
+body:
+  - type: input
+    id: game_name
+    attributes:
+      label: Game Name
+      placeholder: e.g., Space Runner 3D
+    validations:
+      required: true
+  - type: dropdown
+    id: genre
+    attributes:
+      label: Genre
+      options:
+        - Arcade
+        - Puzzle
+        - Board / Strategy (Chess, Checkers, etc.)
+        - 3D / WebGL (Three.js)
+        - Multiplayer
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Game Concept & Tech Stack
+      placeholder: Explain how the game works and what stack it uses (HTML5 Canvas, Three.js, React, etc.)
+    validations:
+      required: true
